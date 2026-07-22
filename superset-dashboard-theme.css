@@ -23,14 +23,11 @@
 
    Основной текст        #344054
    Вторичный текст       #475467
-
    Заголовок таблицы     #eef2f6
    Hover                 #f1f5f9
    Zebra Rows            #f8fafc
-
    Границы               #d0d5dd
    Светлые границы       #edf0f3
-
    Активная вкладка      #e9edf2
    ====================================================================== */
 
@@ -40,311 +37,173 @@
    ОБЩИЙ СТИЛЬ ТАБЛИЦ
    ====================================================================== */
 
-
 /* Общие параметры всех таблиц */
-
 table {
-
     font-size: 12px !important;
-
     color: #344054 !important;
-
     border-collapse: separate !important;
-
     border-spacing: 0 !important;
-
 }
-
 
 /* Заголовки таблиц */
-
 table thead th {
-
     background: #eef2f6 !important;
-
     color: #344054 !important;
-
     font-weight: 800 !important;
-
     text-align: left !important;
-
     vertical-align: middle !important;
-
     padding: 8px 10px !important;
-
     border-bottom: 1px solid #d0d5dd !important;
-
 }
-
 
 /* Hover заголовков */
-
 table thead th:hover {
-
     background: #f1f5f9 !important;
-
 }
-
 
 /* Ячейки */
-
 table tbody td {
-
     color: #475467 !important;
-
     padding: 7px 10px !important;
-
     vertical-align: middle !important;
-
     border-bottom: 1px solid #edf0f3 !important;
-
 }
-
 
 /* Hover строк */
-
 table tbody tr:hover td {
-
     background: #eef2f6 !important;
-
 }
-
 
 /* Убираем вертикальные линии */
-
 table td,
 table th {
-
     border-left: none !important;
-
     border-right: none !important;
-
 }
-
-
 
 /* ======================================================================
    ОБЫЧНЫЕ ТАБЛИЦЫ (Table Chart)
    ====================================================================== */
 
-
 /* Первая колонка обычно содержит название объекта */
-
 .table tbody td:first-child {
-
     text-align: left !important;
-
     font-weight: 500 !important;
-
 }
-
 
 /* Excel Style — каждая вторая строка */
-
 .table tbody tr:nth-child(even) td {
-
     background: #f8fafc !important;
-
 }
-
 
 .table tbody tr:nth-child(odd) td {
-
     background: #ffffff !important;
-
 }
-
-
 
 /* ======================================================================
    PIVOT TABLE
    ====================================================================== */
 
-
 /* Общая таблица */
-
 table.pvtTable {
-
     width: auto !important;
-
 }
-
 
 /* Заголовки колонок */
-
 table.pvtTable thead th.pvtColLabel {
-
     background: #f8fafc !important;
-
     color: #344054 !important;
-
     font-weight: 600 !important;
-
     border: 1px solid #e5e7eb !important;
-
 }
-
 
 /* Подписи осей */
-
 table.pvtTable thead th.pvtAxisLabel {
-
     background: #f1f5f9 !important;
-
     color: #667085 !important;
-
     font-weight: 600 !important;
-
     border: 1px solid #e5e7eb !important;
-
 }
-
 
 /* Итоги */
-
 table.pvtTable th.pvtTotalLabel {
-
     background: #eef2f6 !important;
-
     font-weight: 700 !important;
-
 }
-
 
 /* Значения */
-
 table.pvtTable tbody td.pvtVal {
-
     background: #ffffff !important;
-
     color: #344054 !important;
-
     text-align: center !important;
-
 }
-
 
 /* Названия строк */
-
 table.pvtTable tbody th.pvtRowLabel {
-
     background: #f8fafc !important;
-
     color: #344054 !important;
-
     font-weight: 600 !important;
-
     text-align: left !important;
-
 }
-
 
 /* Hover */
-
 table.pvtTable tbody tr:hover td.pvtVal,
 table.pvtTable tbody tr:hover th.pvtRowLabel {
-
     background: #f1f5f9 !important;
-
 }
-
-
 
 /* ======================================================================
    ВКЛАДКИ (Ant Design Tabs)
    ====================================================================== */
 
-
 /* Контейнер вкладок */
-
 .ant-tabs-nav {
-
     margin-bottom: 1px !important;
-
     padding: 1px !important;
-
 }
-
 
 /* Неактивная вкладка */
-
 .ant-tabs-tab {
-
     background: #ffffff !important;
-
     border: 2px solid #d0d7de !important;
-
     border-radius: 8px !important;
-
     padding: 5px 10px !important;
-
     margin-right: 2px !important;
-
     transition: all .2s ease !important;
-
 }
-
 
 /* Текст вкладок */
-
 .ant-tabs-tab .ant-tabs-tab-btn {
-
     color: #475467 !important;
-
     font-size: 12px !important;
-
     font-weight: 500 !important;
-
 }
-
 
 /* Hover */
-
 .ant-tabs-tab:hover {
-
     background: #f8fafc !important;
-
     border-color: #94a3b8 !important;
-
 }
-
 
 /* Активная вкладка */
-
 .ant-tabs-tab-active {
-
     background: #e9edf2 !important;
-
     border-color: #c9d2dc !important;
-
 }
-
 
 /* Текст активной вкладки */
-
 .ant-tabs-tab-active .ant-tabs-tab-btn {
-
     color: #1f2937 !important;
-
     font-weight: 700 !important;
-
 }
-
 
 /* Убираем стандартную линию Ant Design */
-
 .ant-tabs-ink-bar {
-
     display: none !important;
-
 }
 
-
 /* Скругление карточек */
-
 .ant-tabs-card > .ant-tabs-nav .ant-tabs-tab,
 .ant-tabs-editable-card > .ant-tabs-nav .ant-tabs-tab {
-
     border-radius: 8px !important;
-
 }

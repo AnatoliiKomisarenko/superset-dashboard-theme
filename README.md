@@ -1,5 +1,4 @@
    ## Apache Superset Dashboard Theme
-   ----------------------------------------------------------------------
    
    ### Описание:
    
@@ -7,11 +6,12 @@
 
    ### Что изменено:
    
-   • Общий стиль таблиц
-   • Pivot Table
-   • Table Chart
-   • Чередование строк (Excel Style)
-   • Вкладки (Ant Design Tabs)
+   * Общий стиль таблиц
+   * Pivot Table
+   * Table Chart
+   * Чередование строк (Excel Style)
+   * Вкладки (Ant Design Tabs)
 
    ### Совместимость:
-   • Apache Superset 3.x+
+   
+   * Apache Superset 3.x+

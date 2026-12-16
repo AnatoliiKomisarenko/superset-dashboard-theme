@@ -16,7 +16,7 @@
    
    * Apache Superset 3.x+
 
-   ## Пример sql c Jinja-макросом
+   ## Пример SQL c Jinja-макросом
 
    ### Проблема:
 

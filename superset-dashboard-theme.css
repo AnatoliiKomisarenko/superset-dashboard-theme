@@ -207,3 +207,16 @@ table.pvtTable tbody tr:hover th.pvtRowLabel {
 .ant-tabs-editable-card > .ant-tabs-nav .ant-tabs-tab {
     border-radius: 8px !important;
 }
+
+/* Скрываем подпись Metric в Pivot Table v2 */
+.pivot_table_v_2 table.pvtTable thead tr:nth-of-type(1) th.pvtAxisLabel {
+    color: transparent !important;
+    font-size: 0 !important;
+}
+
+/* ЗАМЕНА ПУСТЫХ ЯЧЕЕК PIVOT НА НОЛЬ */
+table.pvtTable tbody td.pvtVal:empty::before {
+    content: "0";
+    color: #344054;
+    font-size: 12px;
+}

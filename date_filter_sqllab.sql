@@ -73,3 +73,6 @@ with main as (
         dt,
         user_id
     )
+select *
+from main
+;
